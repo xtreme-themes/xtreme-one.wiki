@@ -1,0 +1,3 @@
+In Ihrem WordPress Backend finden Sie im Menü Design den Punkt Xtreme One. Hier sind alle Einstellungen untergebracht, die das Theme global betreffen.
+
+Im Kopfbereich finden Sie Links zu unserer Homepage, zum Supportforum und zu dieser Dokumentation. Fahren Sie eine deutschsprachige WordPress Installation, verweisen die Links auf unsere deutschen Seiten. Bei allen anderen Sprachen verweisen die Links auf die englischen Seiten.

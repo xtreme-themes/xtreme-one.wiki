@@ -1,0 +1,17 @@
+In der Wissensdatenbank zeigen wir Best Practice Beispiele.
+
+* [[WooCommerce-Support]]
+* [[Eigene Sidebars einbinden]]
+* [[Eigene Skip-Links einbinden]]
+* [[Favicon im Frontend ändern]]
+* [[Firebug 101 – Tutorial für CSS Anfänger!]]
+* [[Google Web Fonts einbinden]]
+* [[Home- und Blogseite]]
+* [[Logo im Childtheme ändern]]
+* [[Navigation mit Beschreibung]]
+* [[Schriften per @font-face einbinden]]
+* [[Autorenbilder anzeigen mit Google+ rel=author]]
+* [[Default Avatar einrichten]]
+* [[Demoinhalte importieren]]
+* [[Eigene Layout Container erzeugen]]
+* [[Widgets im Inhaltsbereich einfügen]]

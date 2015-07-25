@@ -1,0 +1,2 @@
+In the menu of your WordPress backend, you can find the option Xtreme One. This contains all settings concerning the theme globally.
+In the head area, you can find links to our homepage, the support forum and this documentation. If your WordPress installation is in German, the links lead to our German sites. In all other languages, the links lead to the English sites.

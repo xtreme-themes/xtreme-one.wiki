@@ -1,0 +1,2 @@
+All of our Childthemes have a default avatar. The image can be found in your Childtheme folder `images` and is called `xtreme-avatar.png`. Please note, you cannot change the file name! But, of course you can overwrite this graphic with your own created graphic. To activate the default avatar, just go into your admin area to Settings->Discussion. There you can find, at the bottom of the page, a selection for a default avatar. [[images/default-avatar-600x332.jpg]]
+Select your Xtreme default avatar and save changes.
