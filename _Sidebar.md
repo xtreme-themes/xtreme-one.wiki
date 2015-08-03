@@ -48,7 +48,7 @@
 
 * [[Xtreme One Dokumentation]]
 * [[Installation|Installation-de]]
-    * [[Github Updater||Github-Updater-de]]
+    * [[Github Updater|Github-Updater-de]]
     * [[Admin-Mitteilungen]]
 * [[Hook Referenz]]
     * [[Actions|Actions-de]]
