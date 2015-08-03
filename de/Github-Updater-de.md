@@ -4,7 +4,5 @@ Benutze den [[Github updater|https://github.com/afragen/github-updater/releases]
 2. Anschließend ist einer neuer Menüpunkt unter "Einstellungen" -> "GitHub Updater" zu finden.
 3. Dort unter "Theme installieren" folgende URL eintragen:
 > https://github.com/xtreme-themes/xtreme-one.git
-
 [[/bilder/github-updater-install-xtreme.png]]
-
 4. Xtreme One Child-Themes auf den gleichen Weg installieren und loslegen!
