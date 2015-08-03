@@ -1,4 +1,5 @@
 * [[Installation]]
+    * [[Github Updater]]
 * [[Hook References]]
     * [[Actions]]
     * [[Filters]]
@@ -47,6 +48,7 @@
 
 * [[Xtreme One Dokumentation]]
 * [[Installation|Installation-de]]
+    * [[Github Updater||Github-Updater-de]]
     * [[Admin-Mitteilungen]]
 * [[Hook Referenz]]
     * [[Actions|Actions-de]]
