@@ -118,4 +118,4 @@ All main containers use the whole width of the browser window. These containers 
 
 ### Embed YAMLs nav_vlist.css
 
-This gives you the possibility to embed `nav_vlist.css`. The style sheet is a vertical navigation that is very useful for pages and categories. To use the style sheet in the theme, you create your own sidebar in the `/includes/sidebars/` folder of your Child Theme and give the list the ym-vlist class.
+This gives you the possibility to embed `nav_vlist.css`. The style sheet is a vertical navigation that is very useful for pages and categories. To use the style sheet in the theme, you create your own sidebar in the `/includes/sidebars/` folder of your Child Theme and give the list the `ym-vlist` class.
